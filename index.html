@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Amrita Navigate - Vigyan Manthan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      overscroll-behavior-y: contain;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.5); opacity: 0.5; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .pulse-animation {
+      animation: pulse 2s infinite ease-in-out;
+    }
+    
+    /* Path Routing Animation - DRAWING EFFECT */
+    @keyframes pathDraw {
+      from {
+        stroke-dashoffset: 2000;
+      }
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+    /* Secondary Flow Animation for continuous movement after drawing */
+    @keyframes pathFlow {
+      from {
+        stroke-dasharray: 20, 15;
+        stroke-dashoffset: 35;
+      }
+      to {
+        stroke-dasharray: 20, 15;
+        stroke-dashoffset: 0;
+      }
+    }
+    .path-animation {
+      stroke-dasharray: 2000;
+      stroke-dashoffset: 2000;
+      animation: pathDraw 1.8s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+    }
+
+    /* Floor Background Draw Animation */
+    @keyframes drawFloor {
+      from {
+        stroke-dashoffset: 3000;
+      }
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+    .floor-draw-path {
+      stroke-dasharray: 3000;
+      stroke-dashoffset: 3000;
+      animation: drawFloor 1.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+
+    /* Fade-in for Rooms */
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .room-fade-in {
+      animation: fadeInScale 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    /* Directional Floor Transitions */
+    @keyframes floorSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    @keyframes floorSlideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    .floor-transition-up {
+      animation: floorSlideUp 0.6s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    }
+    .floor-transition-down {
+      animation: floorSlideDown 0.6s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    }
+    .floor-transition-init {
+      animation: fadeInScale 0.6s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <div id="root"></div>
+</body>
+</html>

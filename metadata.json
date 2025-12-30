@@ -1,0 +1,7 @@
+{
+  "name": "EduNavigate: School Campus Indoor Wayfinding",
+  "description": "A professional-grade indoor navigation system for school campuses, featuring multi-floor SVG maps, animated routing, and QR-code based positioning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
