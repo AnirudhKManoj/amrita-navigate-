@@ -32,17 +32,6 @@
         stroke-dashoffset: 0;
       }
     }
-    /* Secondary Flow Animation for continuous movement after drawing */
-    @keyframes pathFlow {
-      from {
-        stroke-dasharray: 20, 15;
-        stroke-dashoffset: 35;
-      }
-      to {
-        stroke-dasharray: 20, 15;
-        stroke-dashoffset: 0;
-      }
-    }
     .path-animation {
       stroke-dasharray: 2000;
       stroke-dashoffset: 2000;
@@ -107,10 +96,12 @@
 <script type="importmap">
 {
   "imports": {
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "lucide-react": "https://esm.sh/lucide-react@0.475.0",
     "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+    "react/": "https://esm.sh/react@^19.2.3/"
   }
 }
 </script>
